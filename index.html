@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>VIX 期限结构 · VIX Futures Term Structure</title>
+  <meta name="description" content="基于 Cboe 每日结算价的 VIX 期货期限结构曲线，每个交易日自动更新。观察近端恐慌与远端波动率预期。" />
+  <meta name="theme-color" content="#06090f" />
+  <meta property="og:title" content="VIX 期限结构 · VIX Futures Term Structure" />
+  <meta property="og:description" content="Cboe VIX 期货每日结算价曲线，自动更新。" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230b1220'/%3E%3Cpath d='M5 23 L12 15 L18 19 L27 8' fill='none' stroke='%232dd4bf' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+  <div class="page">
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-mark">VX</span>
+        <span class="brand-name">VIX Term Structure<span>波动率期限结构</span></span>
+      </div>
+      <div class="top-meta">
+        <span class="live-dot" aria-hidden="true"></span>
+        <span>每交易日自动更新</span>
+        <span class="sep" aria-hidden="true"></span>
+        <span id="updatedAt">—</span>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <div class="eyebrow">CBOE VIX FUTURES · DAILY SETTLEMENT</div>
+          <h1>VIX 期限结构</h1>
+          <p class="lede">
+            以 Cboe 每日结算价绘制的 VIX 期货曲线，观察近端恐慌与远端预期。<br />
+            数据截至 <strong id="settleDate">—</strong> 收盘。
+          </p>
+        </div>
+        <div class="spot-card">
+          <div class="spot-head"><span>VIX 现货</span><span id="spotDate" class="muted">—</span></div>
+          <div class="spot-main">
+            <div id="spotValue" class="spot-value">—</div>
+            <div id="spotChange" class="spot-change">—</div>
+          </div>
+          <div class="spot-foot">CBOE Volatility Index</div>
+        </div>
+      </section>
+
+      <section class="stats" id="stats" aria-label="关键指标"></section>
+
+      <section class="card chart-card">
+        <div class="card-head">
+          <div>
+            <h2>结算价曲线</h2>
+            <p class="card-sub">横轴为到期日 · 纵轴为期货结算价</p>
+          </div>
+          <div class="controls" id="curveControls">
+            <button type="button" class="chip on" data-series="prev"><i class="swatch prev"></i>上一交易日</button>
+            <button type="button" class="chip" data-series="week"><i class="swatch week"></i>一周前</button>
+            <button type="button" class="chip on" data-series="weeklies">周度合约</button>
+            <button type="button" class="chip on" data-series="spotLine">现货参考</button>
+          </div>
+        </div>
+        <div class="chart" id="termChart"></div>
+        <div class="legend" id="termLegend"></div>
+      </section>
+
+      <div class="grid-2">
+        <section class="card">
+          <div class="card-head">
+            <div>
+              <h2>形态解读</h2>
+              <p class="card-sub">首月 / 次月 / 远月</p>
+            </div>
+            <span class="badge" id="structureBadge">—</span>
+          </div>
+          <div id="readout" class="readout"></div>
+        </section>
+
+        <section class="card">
+          <div class="card-head">
+            <div>
+              <h2>近月走势</h2>
+              <p class="card-sub" id="historySub">—</p>
+            </div>
+            <div class="controls compact" id="histControls">
+              <button type="button" class="chip on" data-h="m1"><i class="swatch" style="background:#2dd4bf"></i>首月 M1</button>
+              <button type="button" class="chip on" data-h="spot"><i class="swatch" style="background:#fbbf24"></i>现货</button>
+              <button type="button" class="chip" data-h="front"><i class="swatch" style="background:#94a3b8"></i>近月合约</button>
+            </div>
+          </div>
+          <div class="chart chart-small" id="historyChart"></div>
+        </section>
+      </div>
+
+      <section class="card table-card">
+        <div class="card-head">
+          <div>
+            <h2>合约明细</h2>
+            <p class="card-sub" id="tableSub">—</p>
+          </div>
+          <div class="table-note"><span class="desktop-note">结算价 · 指数点</span><span class="scroll-hint">左右滑动查看 →</span></div>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>合约</th>
+                <th>类型</th>
+                <th>到期日</th>
+                <th class="num">剩余</th>
+                <th class="num">结算价</th>
+                <th class="num">较现货</th>
+                <th class="num">较上一交易日</th>
+              </tr>
+            </thead>
+            <tbody id="contractRows"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <p>
+          <strong>数据来源</strong>：Cboe 每日期货结算文件（VX 合约）· VIX 现货：CNBC（.VIX）。
+          页面由 GitHub Actions 每交易日自动更新，仅供研究参考，不构成投资建议。
+        </p>
+        <p id="footerUpdated" class="muted">—</p>
+      </footer>
+    </main>
+  </div>
+
+  <div id="errorBanner" class="error-banner" hidden></div>
+  <script src="assets/app.js" defer></script>
+</body>
+</html>
