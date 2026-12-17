@@ -1,319 +1,305 @@
 {
-  "settlementDate": "2026-12-15",
-  "generatedAt": "2026-12-16T09:38:42.073Z",
+  "settlementDate": "2026-12-16",
+  "generatedAt": "2026-12-17T01:56:02.160Z",
   "spot": {
-    "value": 25.4,
-    "prevClose": 24.61,
-    "change": 0.7899999999999991,
-    "changePct": 3.210077204388457,
-    "date": "2026-12-15"
+    "value": 23.77,
+    "prevClose": 25.4,
+    "change": -1.63,
+    "changePct": -6.42,
+    "date": "2026-12-16"
   },
   "contracts": [
     {
-      "symbol": "VX/Z6",
-      "expiry": "2026-12-16",
-      "price": 24.7431,
-      "kind": "M",
-      "dte": 1
-    },
-    {
       "symbol": "VX51/Z6",
       "expiry": "2026-12-23",
-      "price": 24.7431,
+      "price": 22.8234,
       "kind": "W",
-      "dte": 8
+      "dte": 7
     },
     {
       "symbol": "VX52/Z6",
       "expiry": "2026-12-30",
-      "price": 24.7431,
+      "price": 22.8234,
       "kind": "W",
-      "dte": 15
+      "dte": 14
     },
     {
       "symbol": "VX01/F7",
       "expiry": "2027-01-06",
-      "price": 24.7431,
+      "price": 22.8234,
       "kind": "W",
-      "dte": 22
+      "dte": 21
     },
     {
       "symbol": "VX02/F7",
       "expiry": "2027-01-13",
-      "price": 24.7431,
+      "price": 22.8234,
       "kind": "W",
-      "dte": 29
+      "dte": 28
     },
     {
       "symbol": "VX/F7",
       "expiry": "2027-01-20",
-      "price": 23.7489,
+      "price": 22.8234,
       "kind": "M",
-      "dte": 36
+      "dte": 35
     },
     {
       "symbol": "VX04/F7",
       "expiry": "2027-01-27",
-      "price": 23.7489,
+      "price": 22.8234,
       "kind": "W",
-      "dte": 43
+      "dte": 42
     },
     {
       "symbol": "VX/G7",
       "expiry": "2027-02-17",
-      "price": 23.5444,
+      "price": 22.8999,
       "kind": "M",
-      "dte": 64
+      "dte": 63
     },
     {
       "symbol": "VX/H7",
       "expiry": "2027-03-17",
-      "price": 23.4488,
+      "price": 22.9691,
       "kind": "M",
-      "dte": 92
+      "dte": 91
     },
     {
       "symbol": "VX/J7",
       "expiry": "2027-04-21",
-      "price": 23.5502,
+      "price": 23.1995,
       "kind": "M",
-      "dte": 127
+      "dte": 126
     },
     {
       "symbol": "VX/K7",
       "expiry": "2027-05-18",
-      "price": 23.4021,
+      "price": 23.1168,
       "kind": "M",
-      "dte": 154
+      "dte": 153
     },
     {
       "symbol": "VX/M7",
       "expiry": "2027-06-16",
-      "price": 23.3742,
+      "price": 23.1153,
       "kind": "M",
-      "dte": 183
+      "dte": 182
     },
     {
       "symbol": "VX/N7",
       "expiry": "2027-07-21",
-      "price": 23.5491,
+      "price": 23.3575,
       "kind": "M",
-      "dte": 218
+      "dte": 217
     },
     {
       "symbol": "VX/Q7",
       "expiry": "2027-08-18",
-      "price": 23.525,
+      "price": 23.35,
       "kind": "M",
-      "dte": 246
+      "dte": 245
     }
   ],
   "compare": [
     {
       "label": "prev",
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "contracts": [
         {
           "symbol": "VX/Z6",
           "expiry": "2026-12-16",
-          "price": 24.0674,
+          "price": 24.7431,
           "kind": "M",
-          "dte": 2
+          "dte": 1
         },
         {
           "symbol": "VX51/Z6",
           "expiry": "2026-12-23",
-          "price": 24.0674,
+          "price": 24.7431,
           "kind": "W",
-          "dte": 9
+          "dte": 8
         },
         {
           "symbol": "VX52/Z6",
           "expiry": "2026-12-30",
-          "price": 24.0674,
-          "kind": "W",
-          "dte": 16
-        },
-        {
-          "symbol": "VX01/F7",
-          "expiry": "2027-01-06",
-          "price": 24.0674,
-          "kind": "W",
-          "dte": 23
-        },
-        {
-          "symbol": "VX02/F7",
-          "expiry": "2027-01-13",
-          "price": 24.0674,
-          "kind": "W",
-          "dte": 30
-        },
-        {
-          "symbol": "VX/F7",
-          "expiry": "2027-01-20",
-          "price": 23.1642,
-          "kind": "M",
-          "dte": 37
-        },
-        {
-          "symbol": "VX04/F7",
-          "expiry": "2027-01-27",
-          "price": 23.1642,
-          "kind": "W",
-          "dte": 44
-        },
-        {
-          "symbol": "VX/G7",
-          "expiry": "2027-02-17",
-          "price": 23.1373,
-          "kind": "M",
-          "dte": 65
-        },
-        {
-          "symbol": "VX/H7",
-          "expiry": "2027-03-17",
-          "price": 23.0799,
-          "kind": "M",
-          "dte": 93
-        },
-        {
-          "symbol": "VX/J7",
-          "expiry": "2027-04-21",
-          "price": 23.191,
-          "kind": "M",
-          "dte": 128
-        },
-        {
-          "symbol": "VX/K7",
-          "expiry": "2027-05-18",
-          "price": 23.044,
-          "kind": "M",
-          "dte": 155
-        },
-        {
-          "symbol": "VX/M7",
-          "expiry": "2027-06-16",
-          "price": 23.0538,
-          "kind": "M",
-          "dte": 184
-        },
-        {
-          "symbol": "VX/N7",
-          "expiry": "2027-07-21",
-          "price": 23.1763,
-          "kind": "M",
-          "dte": 219
-        },
-        {
-          "symbol": "VX/Q7",
-          "expiry": "2027-08-18",
-          "price": 23.2,
-          "kind": "M",
-          "dte": 247
-        }
-      ]
-    },
-    {
-      "label": "week",
-      "date": "2026-12-08",
-      "contracts": [
-        {
-          "symbol": "VX49/Z6",
-          "expiry": "2026-12-09",
-          "price": 20.9049,
-          "kind": "W",
-          "dte": 1
-        },
-        {
-          "symbol": "VX/Z6",
-          "expiry": "2026-12-16",
-          "price": 20.9049,
-          "kind": "M",
-          "dte": 8
-        },
-        {
-          "symbol": "VX51/Z6",
-          "expiry": "2026-12-23",
-          "price": 20.9049,
+          "price": 24.7431,
           "kind": "W",
           "dte": 15
         },
         {
-          "symbol": "VX52/Z6",
-          "expiry": "2026-12-30",
-          "price": 20.9049,
+          "symbol": "VX01/F7",
+          "expiry": "2027-01-06",
+          "price": 24.7431,
           "kind": "W",
           "dte": 22
         },
         {
-          "symbol": "VX01/F7",
-          "expiry": "2027-01-06",
-          "price": 20.9049,
+          "symbol": "VX02/F7",
+          "expiry": "2027-01-13",
+          "price": 24.7431,
           "kind": "W",
           "dte": 29
         },
         {
-          "symbol": "VX02/F7",
-          "expiry": "2027-01-13",
-          "price": 20.9049,
-          "kind": "W",
+          "symbol": "VX/F7",
+          "expiry": "2027-01-20",
+          "price": 23.7489,
+          "kind": "M",
           "dte": 36
         },
         {
-          "symbol": "VX/F7",
-          "expiry": "2027-01-20",
-          "price": 21.3035,
-          "kind": "M",
+          "symbol": "VX04/F7",
+          "expiry": "2027-01-27",
+          "price": 23.7489,
+          "kind": "W",
           "dte": 43
         },
         {
           "symbol": "VX/G7",
           "expiry": "2027-02-17",
-          "price": 21.6625,
+          "price": 23.5444,
           "kind": "M",
-          "dte": 71
+          "dte": 64
         },
         {
           "symbol": "VX/H7",
           "expiry": "2027-03-17",
-          "price": 21.7824,
+          "price": 23.4488,
           "kind": "M",
-          "dte": 99
+          "dte": 92
         },
         {
           "symbol": "VX/J7",
           "expiry": "2027-04-21",
-          "price": 22.1395,
+          "price": 23.5502,
           "kind": "M",
-          "dte": 134
+          "dte": 127
         },
         {
           "symbol": "VX/K7",
           "expiry": "2027-05-18",
-          "price": 22.1337,
+          "price": 23.4021,
           "kind": "M",
-          "dte": 161
+          "dte": 154
         },
         {
           "symbol": "VX/M7",
           "expiry": "2027-06-16",
-          "price": 22.175,
+          "price": 23.3742,
           "kind": "M",
-          "dte": 190
+          "dte": 183
         },
         {
           "symbol": "VX/N7",
           "expiry": "2027-07-21",
-          "price": 22.35,
+          "price": 23.5491,
           "kind": "M",
-          "dte": 225
+          "dte": 218
+        },
+        {
+          "symbol": "VX/Q7",
+          "expiry": "2027-08-18",
+          "price": 23.525,
+          "kind": "M",
+          "dte": 246
+        }
+      ]
+    },
+    {
+      "label": "week",
+      "date": "2026-12-09",
+      "contracts": [
+        {
+          "symbol": "VX/Z6",
+          "expiry": "2026-12-16",
+          "price": 20.5477,
+          "kind": "M",
+          "dte": 7
+        },
+        {
+          "symbol": "VX51/Z6",
+          "expiry": "2026-12-23",
+          "price": 20.5477,
+          "kind": "W",
+          "dte": 14
+        },
+        {
+          "symbol": "VX52/Z6",
+          "expiry": "2026-12-30",
+          "price": 20.5477,
+          "kind": "W",
+          "dte": 21
+        },
+        {
+          "symbol": "VX01/F7",
+          "expiry": "2027-01-06",
+          "price": 20.5477,
+          "kind": "W",
+          "dte": 28
+        },
+        {
+          "symbol": "VX02/F7",
+          "expiry": "2027-01-13",
+          "price": 20.5477,
+          "kind": "W",
+          "dte": 35
+        },
+        {
+          "symbol": "VX/F7",
+          "expiry": "2027-01-20",
+          "price": 20.7967,
+          "kind": "M",
+          "dte": 42
+        },
+        {
+          "symbol": "VX/G7",
+          "expiry": "2027-02-17",
+          "price": 21.222,
+          "kind": "M",
+          "dte": 70
+        },
+        {
+          "symbol": "VX/H7",
+          "expiry": "2027-03-17",
+          "price": 21.4951,
+          "kind": "M",
+          "dte": 98
+        },
+        {
+          "symbol": "VX/J7",
+          "expiry": "2027-04-21",
+          "price": 21.8935,
+          "kind": "M",
+          "dte": 133
+        },
+        {
+          "symbol": "VX/K7",
+          "expiry": "2027-05-18",
+          "price": 21.9945,
+          "kind": "M",
+          "dte": 160
+        },
+        {
+          "symbol": "VX/M7",
+          "expiry": "2027-06-16",
+          "price": 22.0752,
+          "kind": "M",
+          "dte": 189
+        },
+        {
+          "symbol": "VX/N7",
+          "expiry": "2027-07-21",
+          "price": 22.3,
+          "kind": "M",
+          "dte": 224
         },
         {
           "symbol": "VX/Q7",
           "expiry": "2027-08-18",
           "price": 22.375,
           "kind": "M",
-          "dte": 253
+          "dte": 252
         }
       ]
     }
@@ -321,7 +307,7 @@
   "meta": {
     "source": "Cboe daily futures settlement",
     "spotSource": "CNBC (.VIX)",
-    "contractCount": 14,
+    "contractCount": 13,
     "weeklyCount": 5
   }
 }
