@@ -1,11 +1,11 @@
 {
   "settlementDate": "2026-12-24",
-  "generatedAt": "2026-12-25T01:51:36.306Z",
+  "generatedAt": "2026-12-26T01:47:35.334Z",
   "spot": {
     "value": 14.82,
-    "prevClose": 15.68,
-    "change": -0.86,
-    "changePct": -5.48,
+    "prevClose": 14.82,
+    "change": 0,
+    "changePct": 0,
     "date": "2026-12-24"
   },
   "contracts": [
